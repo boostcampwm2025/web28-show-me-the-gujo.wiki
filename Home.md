@@ -5,8 +5,13 @@
 | <img width="300" alt="image" src="https://avatars.githubusercontent.com/u/155948612?v=4" /> | <img width="300" alt="image" src="https://avatars.githubusercontent.com/u/103023483?v=4" /> | <img width="300" alt="image" src="https://avatars.githubusercontent.com/u/115004531?v=4" /> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/284d8307-814e-4047-b595-8e3425a81a15" /> |
 | 나는야 배추전을 먹는 개발자🥬 | 배추전 히엔조이! | 뜨거운 배추전처럼 뜨거운 열정으로 임하겠습니다~! | 추어탕처럼 진득하게 임하겠습니다~ |
 
+## 팀 성장 목표
+(작성 계획 예정입니다.)
 
-## 그라운드 룰
+## 프로젝트 목표
+(작성 계획 예정입니다.)
+
+## 그라운드룰
 
 1. 건강이 우선이다! 잠 잘자기
 2. 지각하기 않기 >< 지각시 슬랙을 통한 사전 공지하기
