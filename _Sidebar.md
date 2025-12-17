@@ -8,7 +8,7 @@
 ## 📚 프로토타입 ADR
 - [[ADR‐001‐AI‐API]]
 - [[ADR‐002‐zip‐file]]
-- [[ADR‐003]]
+- [[ADR‐003‐Decompression‐Output‐Format]]
 - [[ADR‐004‐AI‐input‐data]]
 - [[ADR‐005‐preprocessing]]
 - [[ADR‐006‐prompt]]
