@@ -11,8 +11,17 @@
 
 ## 저희는 배추전 팀입니다 환영합니다~🥬!
 
+<table>
+  <tr>
+    <td width="35%">
+      <img src="https://github.com/user-attachments/assets/7276f69f-5089-45df-91eb-f110bd7de84f" alt="맛좋은 배추전 사진" width="100%" />
+    </td>
+    <td width="65%">
+
 ### 팀 목표
 - 사용자의 WHY와 만족을 최우선으로, 실제 출시를 목표로 완성도 있는 서비스를 만든다.
 - 팀원 간 이해를 맞추고 작은 디테일까지 문서화하며 함께 주도적으로 개발한다.
 
-<img width="30%" alt="image" alt="맛좋은 배추전 사진" src="https://github.com/user-attachments/assets/7276f69f-5089-45df-91eb-f110bd7de84f" />
+    </td>
+  </tr>
+</table>
