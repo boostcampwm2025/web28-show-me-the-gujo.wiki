@@ -10,6 +10,10 @@
 - [[ADR‐002‐zip‐file]]
 - [[ADR‐003]]
 - [[ADR‐004‐AI‐input‐data]]
+- [[ADR‐005‐preprocessing]]
+- [[ADR‐006‐prompt]]
+- [[ADR‐007‐RAG]]
+- [[ADR‐008‐Techstack]]
 
 ***
 
