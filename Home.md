@@ -1,5 +1,3 @@
-Welcome to the web28-baechu-jeon wiki!
-
 ## 프로젝트 소개
 
 ### 프로젝트 목표
