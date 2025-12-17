@@ -1,10 +1,10 @@
 ## 💻 기획 문서
 - [프로토타입 기획서](https://jungle-song-477.notion.site/2c6dcc5dbaeb80ed8792ee036c266df9)
 - [화면 설계안](https://jungle-song-477.notion.site/2c7dcc5dbaeb80f0b93ce4acc1c157d6)
-### 논의 사항
-- [1주차 프로젝트 논의](https://jungle-song-477.notion.site/2cadcc5dbaeb800f8bd0de44812c8da0?source=copy_link)
+
 ### 기타
 - [시니어 리뷰어 사전자료](https://jungle-song-477.notion.site/2ccdcc5dbaeb80e093c1f7f24c69f725)
+- [피드백 기반 논의 사항](https://jungle-song-477.notion.site/2cadcc5dbaeb800f8bd0de44812c8da0?source=copy_link)
 
 ***
 
