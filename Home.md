@@ -5,7 +5,6 @@ Welcome to the web28-baechu-jeon wiki!
 ### 프로젝트 목표
 
 ## 팀 소개
-## 팀원 소개
 | 김근선 | 노지혜 | 신채은 | 추정우 |
 |:------:|:------:|:------:|:------:|
 | [@geunseonkim](https://github.com/geunseonkim) | [@hienjoy](https://github.com/hienjoy) | [@chae-eunshin](https://github.com/chae-eunshin) | [@chuka9809](https://github.com/chuka9809) |
