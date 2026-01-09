@@ -5,7 +5,7 @@
 ### 기타
 - [피드백 기반 논의 사항](https://jungle-song-477.notion.site/2cadcc5dbaeb800f8bd0de44812c8da0?source=copy_link)
 - [시니어 리뷰어 사전자료](https://jungle-song-477.notion.site/2ccdcc5dbaeb80e093c1f7f24c69f725)
-- [데모 PPT](https://docs.google.com/presentation/d/1FqMSmMi2aemeq1NnE9RDEo3lbrhZfMpo/edit?usp=sharing&ouid=114710903346233062289&rtpof=true&sd=true)
+- [프로토타입 데모 PPT](https://docs.google.com/presentation/d/1FqMSmMi2aemeq1NnE9RDEo3lbrhZfMpo/edit?usp=sharing&ouid=114710903346233062289&rtpof=true&sd=true)
 
 ***
 
