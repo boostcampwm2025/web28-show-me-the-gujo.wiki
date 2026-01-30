@@ -9,6 +9,7 @@
 - [[3주차 데모]]
 - [[4주차 데모]]
 - [[5주차 데모]]
+- [6주차 데모](https://docs.google.com/presentation/d/1alzqCUit2D4BoielGidEP6RkfnCd9ozc3GMSq6MClBY/edit?usp=sharing)
 
 ***
 
