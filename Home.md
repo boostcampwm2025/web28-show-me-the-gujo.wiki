@@ -1,20 +1,90 @@
-## 프로젝트 소개
 
-### 프로젝트 목표
-- 개발자가 프로젝트 구조를 빠르게 이해할 수 있도록 폴더 구조와 아키텍처 관계를 자동으로 분석해서 시각화하는 서비스 출시
+## ⚡️ 프로젝트 소개
+프로젝트의 이해를 돕는 AI 기반  분석 서비스, **showmethegujo(쇼미더구조)** 입니다!
+<br/>
 
-## 팀 소개
-> 저희는 배추전 팀입니다 환영합니다~🥬!
+<img width="700px" src="https://github.com/user-attachments/assets/47932713-06e8-4f4f-8d48-96abb6de06c7" />
 
-| 김근선 | 노지혜 | 신채은 | 추정우 |
-|:------:|:------:|:------:|:------:|
-| [@geunseonkim](https://github.com/geunseonkim) | [@hienjoy](https://github.com/hienjoy) | [@chae-eunshin](https://github.com/chae-eunshin) | [@chuka9809](https://github.com/chuka9809) |
-| <img width="300" alt="image" src="https://avatars.githubusercontent.com/u/155948612?v=4" /> | <img width="300" alt="image" src="https://avatars.githubusercontent.com/u/103023483?v=4" /> | <img width="300" alt="image" src="https://avatars.githubusercontent.com/u/115004531?v=4" /> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/284d8307-814e-4047-b595-8e3425a81a15" /> |
-| 나는야 배추전을 먹는 개발자🥬 | 배추전 히엔조이! | 뜨거운 배추전처럼 뜨거운 열정으로 임하겠습니다~! | 추어탕처럼 진득하게 임하겠습니다~ |
 
-### 팀 목표
+<br/>
 
-- 사용자의 WHY와 만족을 최우선으로, 실제 출시를 목표로 완성도 있는 서비스를 만든다.
-- 팀원 간 이해를 맞추고 작은 디테일까지 문서화하며 함께 주도적으로 개발한다.
+## ⚡️ 해결하고자 했던 문제
+처음 보는 프로젝트를 이해하려면 다음과 같은 과정을 거쳐야 합니다.
+<br/>
 
-<img src="https://github.com/user-attachments/assets/7276f69f-5089-45df-91eb-f110bd7de84f" alt="맛좋은 배추전 사진" width="20%"/>
+<img width="800"  alt="아키텍처 파악 과정" src="https://github.com/user-attachments/assets/a9a3a74d-5538-4108-8a1f-751ece2ba147" />  
+
+보통 새로운 팀 프로젝트에 투입되거나, 기존 프로젝트를 리팩토링을 해야할 때, 아래와 같은 이유로 개발에 들어가기 전, 프로젝트 이해에 많은 시간이 소요됩니다. 
+
+- 아키텍처에 대한 정보가 여러 문서와 코드에 분산되어 있다.
+- 프로젝트 구조를 파악하기 위해 다양한 도구와 파일을 오가야 한다.
+- AI CLI 기반 분석 도구를 사용하더라도, 분석 결과를 팀원들과 공유하기 어렵다.
+
+
+<br/>
+
+## ⚡️ 만들고자 한 핵심 가치
+
+- 매번 반복되는 프로젝트 파악 과정을 자동화하여 온보딩 시간을 단축합니다.
+- AI 프롬프트를 쓸 필요 없이, 업로드 한 번으로 프로젝트의 구조와 핵심 파일을 즉시 파악합니다.
+- 여러 파일을 오가는 번거로움 대신, 시각화된 전체 구조와 코드 설명을 한눈에 확인합니다.
+- 프로젝트 이해도를 팀 전체가 공유하여 누구나 빠르게 실무에 투입될 수 있는 환경을 만듭니다.
+
+<br/>
+
+## ⚡️ 타켓 사용자
+<img width="800px" alt="target" src="https://github.com/user-attachments/assets/d4c4cd41-a9ad-4de9-bed3-53db6e95dacc" />
+
+- **새 프로젝트에 투입된 개발자**
+- **다른 사람의 코드가 궁금한 개발자**
+- **팀원의 온보딩을 돕고 싶은 리더**
+- **내 코드를 정리하고 싶은 개발자**
+
+
+<br/>
+
+## ⚡️ 핵심 기능
+
+### 1. 프로젝트 업로드
+> “번거로운 설정 없이, 분석하고 싶은 프로젝트를 바로 첨부하세요”
+- ZIP 파일 업로드로 로컬 환경의 프로젝트를 그대로 분석 받을 수 있습니다.
+- GitHub Public Repo 링크 업로드로 원하는 프로젝트를 간편하게 분석 받을 수 있습니다.
+
+<br />
+<img width="800" alt="Screenshot 2026-02-02 at 4 41 48 AM" src="https://github.com/user-attachments/assets/4de0a141-60de-41ab-b001-6f4f51d588c7" />   
+<br />
+
+### 2. 분석 진행 상태 확인
+- 업로드 후 분석이 비동기로 진행되며, 진행 상태를 확인할 수 있는 화면을 제공합니다.
+- 분석이 완료되면 결과 페이지로 이동하여 시각화와 코드 설명을 바로 확인할 수 있습니다.
+<img width="800"  alt="Screenshot 2026-02-02 at 4 44 19 AM" src="https://github.com/user-attachments/assets/59d3cc2b-e8dd-4c31-8ec1-a29b52c6cbf9" />
+
+<br />
+
+### 3. 분석 결과 제공
+
+### (1) 다이어그램 시각화
+
+> “프로젝트를 이해하기 위한 맥락-구조-환경을 한눈에 연결합니다.”
+
+- 3가지 유형의 다이어그램을 제공합니다. 
+
+  1. 유저 스토리 : 서비스의 핵심 기능 흐름을 문장으로 설명합니다. 비즈니스 로직에 대한 직관적 이해를 돕습니다. 
+  2. 핵심 파일 트리 : 프로젝트의 주요 로직이 담긴 폴더, 파일의 구조를 확인할 수 있습니다. 노드 클릭 시,  폴더의 역할을 확인하거나  코드 요약 설명을 제공합니다.
+  3. 기술 스택 : FE, BE, DB, Infra로 기술 스택을 그룹핑하여 별도 환경 분석 없이도 프로젝트의 기술적 토대를 이해할 수 있습니다.
+
+<img width="800"  alt="Screenshot 2026-02-02 at 5 05 15 AM" src="https://github.com/user-attachments/assets/f163d437-2fe0-44e7-9835-3fa7f3ad98aa" />
+<br />
+
+### (2) 코드 탭
+- 코드 요약 정보 제공
+  - 사용자가 선택한 파일이 프로젝트에서 어떤 로직을 담당하고 있는지, 코드 상에서 핵심이 되는 부분은 어디인지 전반적인 요약 내용을 빠르게 확인할 수 있습니다. 핵심 코드를 마크다운 형식으로 가독성 있게 요약합니다.
+
+- 프로젝트 상세 분석
+  - 프로젝트의 개요, 목적 및 주요 기능, 구조적 성향 등 AI가 분석한 프로젝트 상세 설명을 제공합니다. 우측 탭에서 언제든지 확인할  수 있습니다.
+
+<img  width="800"  alt="Screenshot 2026-02-02 at 5 05 37 AM" src="https://github.com/user-attachments/assets/dc38bc60-8545-4cbd-b239-f539608f723b" />
+<br />
+
+### 4. 링크 공유
+헤더 상단 링크 추출 버튼을 클릭하여 분석 받은 결과를 공유할 수 있습니다.
