@@ -1,7 +1,8 @@
 
 ## ⚡️ 프로젝트 소개
-프로젝트의 이해를 돕는 AI 기반  분석 서비스, **showmethegujo(쇼미더구조)** 입니다!
+프로젝트의 이해를 돕는 AI 기반  분석 서비스, [**Show Me The Gujo(쇼미더구조)**](https://showmethegujo.site) 입니다!
 <br/>
+
 
 <img width="700px" src="https://github.com/user-attachments/assets/47932713-06e8-4f4f-8d48-96abb6de06c7" />
 
