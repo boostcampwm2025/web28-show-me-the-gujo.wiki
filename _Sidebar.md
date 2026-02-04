@@ -5,6 +5,7 @@
 ## 💻 기획 문서
 - [프로토타입 기획서](https://jungle-song-477.notion.site/2c6dcc5dbaeb80ed8792ee036c266df9)
 - [화면 설계안](https://jungle-song-477.notion.site/2c7dcc5dbaeb80f0b93ce4acc1c157d6)
+- [[프로젝트 상세 디자인]]
 
 ### 기타
 - [피드백 기반 논의 사항](https://jungle-song-477.notion.site/2cadcc5dbaeb800f8bd0de44812c8da0?source=copy_link)
