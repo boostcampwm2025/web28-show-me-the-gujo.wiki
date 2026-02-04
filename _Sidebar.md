@@ -1,6 +1,7 @@
 ## 설계 관련
 - [[인프라 구성 아키텍처]]
 - [[ERD]]
+- [[API 명세]]
 
 ## 💻 기획 문서
 - [프로토타입 기획서](https://jungle-song-477.notion.site/2c6dcc5dbaeb80ed8792ee036c266df9)
