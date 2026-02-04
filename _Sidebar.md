@@ -1,4 +1,4 @@
-## 설계 관련
+## 🗺️ 설계 관련
 - [[인프라 구성 아키텍처]]
 - [[ERD]]
 - [[API 명세]]
@@ -8,6 +8,7 @@
 - [화면 설계안](https://jungle-song-477.notion.site/2c7dcc5dbaeb80f0b93ce4acc1c157d6)
 - [[페이지 상세 디자인]]
 
+## 🤔 기술적 고민 및 해결 
 ### 기타
 - [피드백 기반 논의 사항](https://jungle-song-477.notion.site/2cadcc5dbaeb800f8bd0de44812c8da0?source=copy_link)
 - [시니어 리뷰어 사전자료](https://jungle-song-477.notion.site/2ccdcc5dbaeb80e093c1f7f24c69f725)
