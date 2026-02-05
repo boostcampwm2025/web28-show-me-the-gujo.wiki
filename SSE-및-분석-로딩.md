@@ -1,4 +1,3 @@
-# SSE 및 분석 로딩
 
 ### 1. 실시간 진행 상태 전달 방식 선택 (SSE vs WebSocket vs 폴링)
 
